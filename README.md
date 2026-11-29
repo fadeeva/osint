@@ -50,3 +50,7 @@ A collection of links, tools, and notes.
 ## Check Footprints
 - [Holehe](https://holehe.org/) - toolkit for check emails, phones, usernames etc
 - [Maigret](https://github.com/soxoj/maigret/) - same
+
+## MCP
+- [osint-mcp](https://pypi.org/project/osint-mcp/) - 26 free OSINT tools as MCP
+- [OpenOSINT](https://pypi.org/project/openosint/) - OSINT agent for investigators and security researchers
